@@ -1,0 +1,85 @@
+*{
+    margin:0;
+    padding:0;
+    
+}
+header{
+    position: fixed;
+    
+}
+#portfolio-head{
+    color:white;
+    font-size:30px;
+    font: bold; 
+    display: inline-block;
+    position: absolute;
+    top:20px;
+    left:20px;
+}
+nav{
+    background-color: rgb(79, 125, 189);
+    height: 70px;
+    position: relative;
+    
+}
+nav ul {
+    display:flex;
+    list-style-type:none;
+    flex-direction: row;
+    justify-content: end;
+    
+    right:10px;
+    
+    
+
+    
+    
+}
+nav ul li {
+      margin-right:15px;
+      align-items: center;
+      
+      
+    
+}
+nav ul li button{
+    padding:5px;
+    background-color: rgb(103, 146, 188);
+    border-radius: 5px;
+    border:none;
+    margin-top:30px;
+  
+}
+nav ul li button a{
+    text-decoration: none;
+    color:black;
+    padding:10px;
+
+    
+}
+#myname{
+    font-size: 50px;
+    padding-top:200px;
+    padding-left: 100px;
+}
+table{
+    border-radius: 5px;
+    border-style:double;
+    
+
+}
+#engineer{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+#click{
+    padding-left: 300px;
+    padding-top: 45px;
+
+}
+#download{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
