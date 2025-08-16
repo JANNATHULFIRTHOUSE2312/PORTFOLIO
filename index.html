@@ -1,116 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JANNAH portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-    
-        
-        <nav>
-            <p id="portfolio-head">PORTFOLIO</p>
-            <ul>
-                <li><button><a href="#home">Home</a></button></li>
-                <li><button><a href="#about">About</a></button></li>
-                <li><button><a href="#projects">Projects</a></button></a></li>
-                <li><button><a href="#Contact">Contacts</a></button></li>
-            </ul>
-        </nav>
 
-    
-    <section id="home">
-        
-        <h1 id="myname">JANNATHUL FIRTHOUSE</h1>
-        <p id="engineer">Software Engineer</p>
-        <aside>
-        <img id="myimage" src="">
-        </aside>
-        <p id="click">Click Here For Resume</p>
-        <button id="download" >DOWNLOAD</button>
-        <button>arrow button</button>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">PORTFOLIO</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main>
 
-    </section>
-    <section id="about">
-        <h1>ABOUT ME</h1>
-        <p>Hello! I’m a Software Engineer with a passion for developing innovative and efficient solutions to complex technical challenges. I specialize in building scalable applications and software systems that are user-centric and high-performance. </p>
-        <h1>SKILLS</h1>
-        <table>
-    <thead>
-        <tr>
-            <th>Skill</th>
-            <th>Details</th>
-        </tr>
-    </thead>
-    <tbody>
-        <!-- Programming Language Row -->
-        <tr>
-            <th scope="row">Programming Languages</th>
-            <td>JavaScript, Python, Java, C++, Ruby</td>
-        </tr>
-        
-        <!-- Web Development Row -->
-        <tr>
-            <th scope="row">Web Development</th>
-            <td>React, Node.js, Express, HTML, CSS, Bootstrap, Vue.js</td>
-        </tr>
-        
-        
-        <tr>
-            <th scope="row">Databases</th>
-            <td>MySQL, PostgreSQL, MongoDB, Firebase</td>
-        </tr>
-        
-        <!-- Version Control Row -->
-        <tr>
-            <th scope="row">Version Control</th>
-            <td>Git, GitHub, GitLab, Bitbucket</td>
-        </tr>
-
-        
-
-        
-
-        <!-- Frameworks & Libraries -->
-        <tr>
-            <th scope="row">Frameworks & Libraries</th>
-            <td>React,  Express.js, Spring Boot</td>
-        </tr>
-
-        <!-- Testing & Debugging -->
-        <tr>
-            <th scope="row">Testing & Debugging</th>
-            <td>Selenium, Postman</td>
-        </tr>
-
-        <!-- Mobile Development -->
-        <tr>
-            <th scope="row">Mobile Development</th>
-            <td>React Native, Android Studio</td>
-        </tr>
-        
-        
-    </tbody>
-</table>
-
-        
-    </section>
-    <section id="projects">
-        <div id="project">
-            <div id="pro1">project1</div>
-            <div id="pro2">project2</div>
-            <div id="pro3">project3</div>
-            <div id="pro4">project4</div>
+    <!-- Home Section -->
+    <section id="home" class="section home">
+      <div class="home-content">
+        <img src="https://i.imgur.com/4ZQZ4ZO.png" alt="Your Photo" class="profile-img"/>
+        <div class="intro">
+          <h1>Hi, I'm <span>Jannathul Firthouse</span></h1>
+          <p>Fresher Software Engineer | Passionate Coder | Fast Learner</p>
         </div>
-
+      </div>
     </section>
-    <section id="contacts">
-        <form action="">
 
-        </form>
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <h2>About Me</h2>
+      <p class="about-text">I am a fresher software engineer passionate about building digital solutions.<br>
+         I enjoy problem-solving and bringing ideas to life using code.<br>
+         Eager to learn, grow, and contribute to meaningful tech projects.</p>
+      <div class="skills-table">
+        <div class="skill-card">
+          <h3>Frameworks</h3>
+          <ul>
+            <li>React</li>
+            <li>Bootstrap</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Databases</h3>
+          <ul>
+            <li>MySQL</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+      </div>
     </section>
-    
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <h2>Projects</h2>
+      <div class="cards-container">
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200" alt="Project 1">
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio using HTML, CSS & animations.</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200" alt="Project 2">
+          <h3>E-commerce Layout</h3>
+          <p>Fully responsive UI built with Bootstrap and Flexbox.</p>
+        </div>
+        <div class="card">
+          <img src="https://via.placeholder.com/300x200" alt="Project 3">
+          <h3>To-Do App</h3>
+          <p>Simple task manager using JS and local storage.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <h2>Contact Me</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Mobile Number" required />
+        <input type="email" placeholder="Email ID" required />
+        <textarea rows="5" placeholder="About..." required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Jannathul Firthouse All rights reserved.</p>
+  </footer>
+
 </body>
 </html>
