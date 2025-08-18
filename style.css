@@ -127,12 +127,14 @@ a {
   display: flex;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
+  
   gap: 1rem;
   padding: 1rem;
 }
 .card {
   flex-shrink: 0;
   min-width: 300px;
+  width:50%;
   border-radius: 12px;
   background: #ffffff;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
